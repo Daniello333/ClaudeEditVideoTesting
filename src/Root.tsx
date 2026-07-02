@@ -1,17 +1,17 @@
 import "./index.css";
 import { Composition } from "remotion";
-import { MyComposition } from "./Composition";
+import { InstagramReel, TOTAL_DURATION_IN_FRAMES } from "./InstagramReel";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition
-        id="MyComp"
-        component={MyComposition}
-        durationInFrames={60}
+        id="InstagramReel"
+        component={InstagramReel}
+        durationInFrames={TOTAL_DURATION_IN_FRAMES}
         fps={30}
-        width={1280}
-        height={720}
+        width={1080}
+        height={1920}
       />
     </>
   );
